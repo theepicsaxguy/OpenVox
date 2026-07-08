@@ -21,7 +21,7 @@
     "esbuild": "^0.27.3",
     "eslint": "^10.0.0",
     "orval": "^8.4.2",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.0",
     "yaml": "^2.0.0"
   },
   "dependencies": {
